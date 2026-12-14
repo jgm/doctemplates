@@ -26,6 +26,8 @@
 
   * Remove explicit Typeable derivations
 
+  * Require base >= 4.11, remove some CPP.
+
   * Remove stack.yaml.
 
 ## 0.11.1

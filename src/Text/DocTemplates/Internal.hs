@@ -1,4 +1,3 @@
-{-# LANGUAGE CPP #-}
 {-# LANGUAGE ConstraintKinds #-}
 {-# LANGUAGE GeneralizedNewtypeDeriving #-}
 {-# LANGUAGE MultiParamTypeClasses #-}
@@ -58,10 +57,6 @@ import Data.Containers.ListUtils (nubOrd)
 import qualified Data.Vector as V
 import Data.Scientific (floatingOrInteger)
 import Data.List (intersperse, isPrefixOf)
-#if MIN_VERSION_base(4,11,0)
-#else
-import Data.Semigroup
-#endif
 
 -- | A template.
 data Template a =

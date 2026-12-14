@@ -1,4 +1,3 @@
-{-# LANGUAGE CPP #-}
 {-# LANGUAGE OverloadedStrings #-}
 {-# OPTIONS_GHC -Wno-unused-do-bind #-}
 {- |
@@ -27,10 +26,6 @@ import qualified Data.Text.Read as T
 import System.FilePath
 import Text.DocTemplates.Internal
 import qualified Text.DocLayout as DL
-#if MIN_VERSION_base(4,11,0)
-#else
-import Data.Semigroup ((<>), Semigroup)
-#endif
 
 -- | Compile a template.  The FilePath parameter is used
 -- to determine a default path and extension for partials
