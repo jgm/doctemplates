@@ -24,6 +24,10 @@
 
   * Depend on insert-ordered-containers.  Require aeson >= 2.0.
 
+  * Remove explicit Typeable derivations
+
+  * Remove stack.yaml.
+
 ## 0.11.1
 
   * Add `getVariables`, returning free variables of a template [API change].
